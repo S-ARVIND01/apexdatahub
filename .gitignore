@@ -1,0 +1,63 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.envrc.local
+*.pem
+*.key
+
+# ── DuckDB database files ─────────────────────────────────────────────────────
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# ── FastF1 cache ──────────────────────────────────────────────────────────────
+backend/data/cache/
+
+# ── Parquet / data exports ───────────────────────────────────────────────────
+backend/data/parquet/
+
+# Local reports and temporary work files
+/output/
+/tmp/
+
+# ── Test / coverage ───────────────────────────────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/playwright-report/
+frontend/test-results/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
